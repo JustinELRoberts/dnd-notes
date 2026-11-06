@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-03-12T21:47:07.478Z
-modified: 2026-09-26T13:50:58.219Z
-published: 2026-09-26T13:50:58.219Z
+modified: 2026-11-06T03:05:09.987Z
+published: 2026-11-06T03:05:09.987Z
 Gender: Male
 Race: "[[human-xphb|Human]]"
 Class: "[[ranger-xphb|Ranger]]"
@@ -18,5 +18,9 @@ Raelor grew up close to the land. Years tending animals and cultivating the eart
 
 ## Since
 
+- Missed [[15-Joining Forces]]
 - [[The Mirror Of What Is]] told him, of the rest of the party: "One of them are lying to you. One of them are working for [[V]]"
 - He impersonated [[V]] with the [[hat-of-disguise|Hat of Disguise]] at the [[CFN Headquarters]] to bury a story about [[The Prophesizers]], and walked out with the [[Water Symbol Stone]] and the [[Water Symbol Glossary]]
+- Opened a tomb in [[The Piper]]'s basement in [[16-Killing The Piper#The aftermath]] and took a golden-bladed sword with a sun on both sides of the hilt and crescent moons on the crossguard
+- His sword is a [[sun-blade|Sun Blade]]. Touching it to [[Rithas]]'s [[frost-brand|Frost Brand Longsword]] in [[17-In Theratinas Head#Our new items]] put him in the [[Shadowfell]] in Rithas's place until [[Roz Rozum|Roz]] dispelled it. Per [[Bruce]]'s memory, both blades belong to a sharply dressed [[elf]] who plans to be resurrected
+- He's looking for a shield. He asked [[Bruce]] why he abandoned the plan at [[The South Tavern]] so easily ("good luck, guys"), and bought a cheap shield in [[Campaigns/Under The Ash/Locations/Evermore/Virelya/Carrowyn/index|Carrowyn]]

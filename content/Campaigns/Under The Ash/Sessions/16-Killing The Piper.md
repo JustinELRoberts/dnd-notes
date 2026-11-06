@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-10-22T20:54:04.437Z
-modified: 2026-10-23T02:22:52.147Z
-published: 2026-10-23T02:22:52.147Z
+modified: 2026-11-05T23:58:30.942Z
+published: 2026-11-05T23:58:30.942Z
 Date: 2026-10-22
 Party:
   - "[[Callie Dawnsong|Cal]]"
@@ -11,11 +11,19 @@ Party:
   - "[[Roz Rozum|Roz]]"
   - "[[Theodore Shellington|Theodore]]"
   - "[[Yharov Stonebrow|Yharov]]"
-Start Day:
-End Day:
+  - "[[Aellea]]"
+  - "[[Caelan]]"
+  - "[[Modo]]"
+  - "[[Tamella Dib|Tam]]"
+  - "[[Torgar Anvilstriker|Torgar]]"
+  - "[[Vareth]]"
+Start Day: 24
+End Day: 24
 ---
 
 ## Summary
+
+[[Roz Rozum|Roz]] used [[message-xphb|Message]] to get [[Bruce]] to agree to walk away from [[The South Tavern]] with a few of his men for 15,000 gold, which we haven't paid yet and may not. The rest were paid by [[The Piper]], and when [[Theodore Shellington|Theodore]] was spotted through a window we fought and killed them all. In the basement, a book of [[forgotten-realms-milil|Milil]] warned that the Piper's music can be _felt_, so [[silence-xphb|Silence]] might not stop him, and Theodore solved the door's musical puzzle with a natural 20. Inside, the Piper had ten dragons and said he needed three more for his ritual. He tried to talk us out of fighting, failed, and after a long, brutal fight we killed him. The three stolen dragons flew home to their owners. In the back room we recovered the [[notebook with a sleeping face on its cover|notebook]], found statues of [[Sable Dawnwick]] and [[Vigel Revere]], and opened a chest of magic rings and necklaces and a [[helm-of-teleportation|Helm of Teleportation]]. The tombs in the main room held more swords, including a golden sun-and-moon blade that [[Raelor]] took.
 
 ## Events
 
@@ -23,6 +31,7 @@ End Day:
 
 - [[Roz Rozum|Roz]] uses [[message-xphb|Message]] to communicate with [[Bruce]] inside
 - We are able to convince him to leave (with a few of his men) for 15,000 gold
+  - We haven't paid him yet; we haven't decided whether we will
   - Most of his men remain inside (paid by [[The Piper]])
 - We begin preparing to go in and fight
 - As [[Theodore Shellington|Theodore]] walks past a window to get into position, he is spotted
@@ -62,8 +71,10 @@ End Day:
   - The [[notebook with a sleeping face on its cover]]
     - [[Theodore Shellington|Theodore]] stores it away
   - Statues on the left and right:
-    - On the right is a man with blades and a headscarf
-      - [[King Halfred]]
+    - On the right is a [[halfling]] woman with psychic blades and a headscarf
+      - [[Sable Dawnwick]], the Starkeeper
+      - She was a PC in another campaign in our world: The First Story
+      - Supposedly [[King Halfred]] had the statue erected of her
     - On the left is a noble man, broad of solderis,
       - A [[dwarf]] man: [[Vigel Revere]]
       - He fought in [[The Dwarven War]]

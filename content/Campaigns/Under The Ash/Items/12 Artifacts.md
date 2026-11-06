@@ -3,8 +3,8 @@ publish: true
 aliases:
   - 12 artifacts
 created: 2026-04-17T02:14:28.946Z
-modified: 2026-10-11T20:02:32.356Z
-published: 2026-10-11T20:02:32.356Z
+modified: 2026-11-05T23:29:40.184Z
+published: 2026-11-05T23:29:40.184Z
 tags:
   - 12-Artifacts
 ---
@@ -25,6 +25,6 @@ The items we have encountered so far are:
 
 The book has shown us [[The Necklace of Life]] as the next one to find. [[The Ring of Endless Power]] is named in [[The Letter to Grindledark]] but we have not seen it or its page.
 
-The five sealed artifacts went with the [[notebook with a sleeping face on its cover|notebook]] when [[The Piper]] stole it in [[14-The Piper]].
+The five sealed artifacts went with the [[notebook with a sleeping face on its cover|notebook]] when [[The Piper]] stole it in [[14-The Piper]]. We recovered it in [[16-Killing The Piper]].
 
 See [[Seal the 12 Artifacts]] for who else is hunting them.

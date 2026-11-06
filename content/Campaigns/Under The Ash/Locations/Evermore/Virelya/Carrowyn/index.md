@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Carrowyn
 created: 2026-03-26T21:52:46.095Z
-modified: 2026-10-11T20:02:32.353Z
-published: 2026-10-11T20:02:32.353Z
+modified: 2026-11-06T03:05:09.948Z
+published: 2026-11-06T03:05:09.948Z
 LocationType: City
 tags:
 ---
@@ -41,6 +41,7 @@ A wealthy, expensive retirement city in five sections; see Places below.
 - The cold has been building for months, but the extreme cold began only days before we got there
 - The newspaper boy: "About a week ago we saw giant red eyes in the sky, then they just went away"
 - The [[CFN Headquarters|CFN]] newspaper headlines were all [[Campaigns/Under The Ash/Locations/Evermore/Iskar’Thul/index|Iskar’Thul]]: frost waves, an ancient roar, and the city's fear of having to choose between [[Campaigns/Under The Ash/Locations/Evermore/Iskar’Thul/index|Iskar’Thul]] and [[Campaigns/Under The Ash/Locations/Evermore/Karvok Thuldor/index|Karvok Thuldor]]
+- [[Bruce]]'s memory in [[17-In Theratinas Head#Bruce shows up]] ties the cold to [[Drakhakar]]: the Piper's group wanted the dragons' power to "end the cold freezes"
 
 ## Places
 

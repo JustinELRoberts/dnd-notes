@@ -3,8 +3,8 @@ publish: true
 aliases:
   - notebook with a sleeping face on its cover
 created: 2026-03-23T21:04:59.064Z
-modified: 2026-10-11T20:02:32.356Z
-published: 2026-10-11T20:02:32.356Z
+modified: 2026-11-05T23:29:40.183Z
+published: 2026-11-05T23:29:40.183Z
 tags:
   - 12-Artifacts
 ---
@@ -26,7 +26,7 @@ The pages are blank until an artifact is placed inside. Each one sealed reveals 
 
 [[Avenj]]'s last words before his spirit departed were not to let [[The Council of the Cold Veil|Council of the Cold Veil]] get this book.
 
-**Stolen.** [[The Piper]] took it from us in [[14-The Piper]] using [[song-into-the-past|Song Into the Past]], then [[teleport-xphb|Teleport]]ed away. Whereabouts unknown.
+[[The Piper]] stole it in [[14-The Piper]] using [[song-into-the-past|Song Into the Past]], then [[teleport-xphb|Teleport]]ed away. We killed him and got it back from the back room of his basement under [[The South Tavern]] in [[16-Killing The Piper#The aftermath]]. [[Theodore Shellington|Theodore]] has it again.
 
 ## Uses
 

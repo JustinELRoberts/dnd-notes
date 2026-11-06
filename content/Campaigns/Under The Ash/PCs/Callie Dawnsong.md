@@ -4,8 +4,8 @@ aliases:
   - Cal
   - Callie
 created: 2026-03-12T21:01:19.797Z
-modified: 2026-10-11T19:57:56.812Z
-published: 2026-10-11T19:57:56.812Z
+modified: 2026-11-06T03:05:09.983Z
+published: 2026-11-06T03:05:09.983Z
 Gender: Female
 Race: "[[half-elf|Half-Elf]]"
 Class: "[[bard-xphb|Bard]]"
@@ -25,3 +25,6 @@ Callie “Cal” Dawnsong is a traveling [[bard|Bard]] and investigator who once
 - [[Yharov Stonebrow|Yharov]]'s warning from [[The Mirror Of What Is]] was about them: they came out of the blue, have told us nothing about themself, and are focused only on [[Theratina]]
 - They shared their memory of the full moon with [[Roz Rozum|Roz]] in [[13-Full Moon#The full moon]]. It went both ways without them meaning it to, and they saw where his soul had been taken: [[The Unknown's Prison]]
 - Fled to the [[Feywild]] with [[Theodore Shellington|Theodore]] and [[Theratina]] during the fight with [[The Piper]] in [[14-The Piper]]
+- Spent a week of Feywild time there before [[Modo]] and [[Tamella Dib|Tam]] brought them back in [[15-Joining Forces#In the Feywild]], arriving the moment they had left
+- Helped kill [[The Piper]] in [[16-Killing The Piper]]
+- Cast [[haste-xphb|Haste]] on [[Yharov Stonebrow|Yharov]] to catch [[Bruce]] in [[17-In Theratinas Head#Bruce shows up]], then showed us one of Bruce's memories: him, [[The Piper]], and a sharply dressed [[elf]] planning a resurrection

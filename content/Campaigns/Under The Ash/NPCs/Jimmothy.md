@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Roz's Shield
 created: 2026-04-13T21:07:54.400Z
-modified: 2026-09-14T00:10:13.128Z
-published: 2026-09-14T00:10:13.128Z
+modified: 2026-11-06T03:05:09.951Z
+published: 2026-11-06T03:05:09.951Z
 Age: Not known
 Gender: Male
 Race: "[[genasi-water-mpmm|Genasi (Water)]]"
@@ -25,6 +25,8 @@ He is also a party line — other gods borrow his face. [[forgotten-realms-malar
 
 - He does not trust the lycanthropes ([[Ferrar]], [[Thompson]], and so on)
 - He knew about the rumor of a [[Three Wizards]] apprentice at [[The Shaded Cavern]], which is what sent us to [[The Blue Apprentice]]
+- Asked for his thoughts before we split up in [[15-Joining Forces]], he refused, told [[Torgar Anvilstriker|Torgar]] to "let the light shine on this one" (meaning [[Roz Rozum|Roz]]), and left
+- He was made in [[The Great Forge]] in [[The Obsidian Mountains]] ([[17-In Theratinas Head#Next steps]]). [[Roz Rozum|Roz]] asked because [[Raelor]] wants a shield
 
 ## Motivations
 

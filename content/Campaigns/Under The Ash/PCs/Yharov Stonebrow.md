@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Yharov
 created: 2026-03-12T22:14:50.641Z
-modified: 2026-09-26T13:50:58.219Z
-published: 2026-09-26T13:50:58.219Z
+modified: 2026-11-06T03:05:09.989Z
+published: 2026-11-06T03:05:09.989Z
 Gender: Male
 Race: "[[goliath-xphb|Goliath]]"
 Class: "[[monk-xphb|Monk]]"
@@ -25,3 +25,7 @@ Yharov was exiled from his clan due to showing innate aptitude for the shadow ar
 - He was the only one [[V]]'s charm didn't take on the way into [[Myrrh’s Hollow South]], and the only one who saved against [[The Mirror Of What Is]]. The mirror still told him: "[[Callie Dawnsong|Cal]] came out of the blue and hasn't told you anything about themself. The only thing they are focused on is [[Theratina]]. Why?"
 - [[The Blue Apprentice]] warned in [[12-The Executioner#At The Shaded Cavern]] that Yharov may die later, depending on whether we stayed to fight [[The Executioner]] or not
 - He found the padlocked door, the [[alarm-xphb|Alarm]] spell, and the sugar circle in the basement of [[The Sabertooth Tavern]], and later cracked the latch and dial on the [[Water Symbol Stone]] that gave us the [[steel and coral key]]
+- Told [[Caelan]] and [[Tamella Dib|Tam]] [[Theratina]]'s story on watch in [[15-Joining Forces]], and heard their side: their stolen dragons, and the growth spurt that lined up with her revival
+- He climbed to a window of [[The South Tavern]] and overheard [[The Piper]] and [[Bruce]]; see [[15-Joining Forces#Outside The South Tavern]]
+- Hasted by [[Callie Dawnsong|Cal]], he ran down [[Bruce]] in [[17-In Theratinas Head#Bruce shows up]]
+- In the labyrinth in [[17-In Theratinas Head#In some labyrinth]] he found no traps on the lever with a natural 20, then tried to pickpocket [[The Lesser Man]]. The Lesser Man pulled a string and one of Yharov's fingers disappeared. He got a small, heart-shaped silver locket. Pulling another string himself summoned a [[tyrannosaurus-rex|Tyrannosaurus Rex]]

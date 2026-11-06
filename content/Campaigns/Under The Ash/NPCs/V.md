@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-07-24T00:46:24.457Z
-modified: 2026-10-11T20:04:40.436Z
-published: 2026-10-11T20:04:40.436Z
+modified: 2026-11-06T03:05:09.981Z
+published: 2026-11-06T03:05:09.981Z
 Age: Not known
 Gender: Female
 Race: Not known
@@ -29,6 +29,8 @@ She gave us a day's head start from [[The Executioner]], then cut it to twelve h
 
 ## What we know
 
+- Her real name is Veronica, per [[The Piper]] in [[15-Joining Forces#Outside The South Tavern]]. He had stopped working for her and wanted to usurp her. [[Bruce]] is scared of her
+- [[Gale]], from a splinter of [[The Council of the Cold Veil|The Council]], knows her
 - She wrote [[The Letter to Grindledark]], ordering [[Ned Grindledark]] to gather [[The Earrings of Control]], [[The Ring of Endless Power]], and [[The Necklace of Life]], and dangling his son's resurrection
 - She took [[The Stoneheart]] off [[Thompson]] and abandoned him sick in his camp
 - She gave [[Bruce]] the job of killing six dragons in [[Grumdur-Khaz]] "before they get big"
@@ -38,6 +40,7 @@ She gave us a day's head start from [[The Executioner]], then cut it to twelve h
 - [[The Mirror Of What Is]] told [[Raelor]] that one of the party is lying to us and working for her
 - [[The Prophesizers]] are led by a good-looking woman, per the [[gnome]]s at the [[CFN Headquarters]]. It may well be her
 - [[A small girl wearing red]] says V is the one who put her out back of [[The Laughing Root]], and offered to tell us everything about her
+- [[Bruce]] says he's done working with her ([[17-In Theratinas Head#Bruce shows up]]). He and [[The Piper]] had a plan to stop hers, and he asked the Piper not to "end up like V, essentially freeing [[The Unknown]]"
 
 ## Motivations
 

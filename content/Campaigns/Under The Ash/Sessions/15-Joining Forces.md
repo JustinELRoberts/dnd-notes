@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-10-11T20:11:57.508Z
-modified: 2026-10-12T00:43:54.661Z
-published: 2026-10-12T00:43:54.661Z
+modified: 2026-11-05T23:58:30.942Z
+published: 2026-11-05T23:58:30.942Z
 Date: 2026-10-11
 Party:
   - "[[Callie Dawnsong|Cal]]"
@@ -18,14 +18,14 @@ Party:
   - "[[Torgar Anvilstriker|Torgar]]"
   - "[[Vareth]]"
 Start Day: 23
-End Day:
+End Day: 24
 ---
 
 ## Summary
 
-## Events
+Our crossover with Ice Meets Blood begins. The six strangers from the end of last session are [[Aellea]], [[Caelan]], [[Modo]], [[Tamella Dib|Tam]], [[Torgar Anvilstriker|Torgar]], and [[Vareth]], and [[The Piper]] stole three of their pet dragons. [[Modo]] and [[Tamella Dib|Tam]] pulled [[Theodore Shellington|Theodore]], [[Callie Dawnsong|Cal]], and [[Theratina]] out of the [[Feywild]] after a week there, landing the same moment they left, and Theodore found the [[notebook with a sleeping face on its cover|notebook]] gone. We split up to check the two taverns the Piper frequents. On the road, [[Roz Rozum|Roz]] prayed with [[Torgar Anvilstriker|Torgar]], began to forgive himself, and used his one returned spell, [[remove-curse-xphb|Remove Curse]], to end his lycanthropy. The other watches compared notes: the six prophesied dragons can change shape, [[Theratina]] may be one of them, and her revival lined up with the dragons' growth spurt and red eyes in the sky. [[The North Tavern]] had only a [[man in white robes]] who said the Piper had hired away all the bards. Outside [[The South Tavern]], [[Yharov Stonebrow|Yharov]] overheard the Piper with [[Bruce]]: the Piper is one of [[The Horsemen]], and he means to ride [[Drakhakar]], control [[The Unknown]], and usurp [[V]], whose real name is Veronica.
 
-#### Outside the burning [[The Sabertooth Tavern|Sabertooth Tavern]]
+## Events
 
 - Here we begin our crossover with another campaign in our world: Ice Meets Blood
   - The 6 people we encountered at the end of the previous session are [[Aellea]], [[Caelan]], [[Modo]], [[Tamella Dib|Tam]], [[Torgar Anvilstriker]], and [[Vareth]]
@@ -172,7 +172,7 @@ End Day:
 
 ---
 
-### In [[The South Tavern]]
+### Outside [[The South Tavern]]
 
 - [[Torgar Anvilstriker|Torgar]] uses [[locate-object-xphb|Locate Object]] on his ring
   - It is inside
