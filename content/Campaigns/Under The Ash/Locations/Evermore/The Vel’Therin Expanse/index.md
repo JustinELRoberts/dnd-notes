@@ -12,10 +12,9 @@ tags:
 ---
 
 ## Description
-
 A forest of ancient light where silver leaves glow beneath a sky that never fully turns to night Three kingdoms stand divided within it:
 
-1. [[Aelthar Sylora]],
+1. [[Aelthar Sylora]], 
 2. [[Thalan’dor]]
 3. [[Campaigns/Under The Ash/Locations/Evermore/The Vel’Therin Expanse/Vel Rau'dan/index]]
 

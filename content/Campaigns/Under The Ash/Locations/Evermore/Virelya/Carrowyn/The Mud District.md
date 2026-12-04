@@ -10,7 +10,6 @@ tags:
 ---
 
 ## Description
-
 The northern district of [[Campaigns/Under The Ash/Locations/Evermore/Virelya/Carrowyn/index|Carrowyn]], and the only modest one; the other four sections are wealthy. Vines grow across the roofs and the trees are blossoming year round, which makes it the most beautiful part of the city despite being the poorest.
 [[dwarf]]s, [[minotaur-mpmm|Minotaur]]s, and the like live here.
 Carrowyn's newspaper is printed in "The Valley" here, at the [[CFN Headquarters]].

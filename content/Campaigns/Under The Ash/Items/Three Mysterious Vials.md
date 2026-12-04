@@ -8,14 +8,11 @@ tags:
 ---
 
 ## Description
-
 In [[00-First Session]], we took these from the [[Scary Frankenstein Guy|stitched boy]] after burying him alive. There is a purple, silver, and green vial.
-
 ## Uses
-
 - Green vial:
-  - Used to "call upon" [[Lord Vecna]] (see [[02-The Hag#Green Vial]])
+	- Used to "call upon" [[Lord Vecna]] (see [[02-The Hag#Green Vial]])
 - Silver vial:
-  - We don't know what it does, but it worth _a lot_ (see [[02-The Hag#Silver Vial]])
+	- We don't know what it does, but it worth *a lot* (see [[02-The Hag#Silver Vial]])
 - Purple vial:
-  - [[Tears of Silvanus]]
+	- [[Tears of Silvanus]]

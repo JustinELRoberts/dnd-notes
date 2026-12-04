@@ -10,10 +10,7 @@ tags:
 ---
 
 ## Description
-
 Loyal to the [[human-xphb|Human]]s and smells of smoke and sweat. They burn effigies of kings they no longer trust. Their scarecrows move at night, though none claim to see them do it.
-
 ## Places
-
 - [[Hay District]]
-- [[Potitor's Tower]] — [[Potitor Bongo]]'s home, outside the city
+- [[Potitor's Tower]] — [[Potitor Bongo]]'s home, outside the city 

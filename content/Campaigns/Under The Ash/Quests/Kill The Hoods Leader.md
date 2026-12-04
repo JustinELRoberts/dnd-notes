@@ -12,16 +12,11 @@ tags:
 ---
 
 ## Description
-
 From the job board of [[The Citadel of Vel Rau'dan]]:
-
 > Eliminate the head leader of [[The Hoods|The Hoods Faction]]; 10,000 gold pieces per person
-> [[Bruce]]'s own men turned on him for this bounty during our fight with [[The Piper]] ([[17-In Theratinas Head#Bruce shows up]]). He survived and came to us bloodied.
-
+[[Bruce]]'s own men turned on him for this bounty during our fight with [[The Piper]] ([[17-In Theratinas Head#Bruce shows up]]). He survived and came to us bloodied.
 ## Rewards
-
 - 10,000g per person
-
 ## Objectives
-
 - [ ] Kill [[Bruce|Bruce]]?
+ 

@@ -10,5 +10,4 @@ tags:
 ---
 
 ## Description
-
 One of the three [[Sabertooth Beasts]] factions, from [[Moon Hollow]].

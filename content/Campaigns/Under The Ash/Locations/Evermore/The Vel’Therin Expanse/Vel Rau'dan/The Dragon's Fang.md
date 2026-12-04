@@ -9,7 +9,6 @@ tags:
 ---
 
 ## Map
-
 ```zoommap
 imageBases:
   - path: Campaigns/Under The Ash/Locations/_img/The Dragon's Fang Map.png
@@ -25,7 +24,5 @@ resizable: false
 render: canvas
 id: The Dragon's Fang-map
 ```
-
 ## Description
-
 An inn in [[Campaigns/Under The Ash/Locations/Evermore/The Vel’Therin Expanse/Vel Rau'dan/index|Vel Rau'dan]]

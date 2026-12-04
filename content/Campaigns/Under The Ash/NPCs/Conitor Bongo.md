@@ -13,12 +13,8 @@ aliases:
 tags:
 ---
 
-![[Campaigns/Under The Ash/NPCs/_img/Beard Bongo.png| center | 300]]
-
+![[/Campaigns/Under The Ash/NPCs/_img/Beard Bongo.png | center | 300]]
 ## Description
-
 A [[tiefling]] with a five o'clock shadow.
-
 ## Motivations
-
 - TBD

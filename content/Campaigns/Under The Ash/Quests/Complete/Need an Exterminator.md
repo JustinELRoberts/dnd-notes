@@ -12,16 +12,10 @@ tags:
 ---
 
 ## Description
-
 From the job board of [[The Citadel of Vel Rau'dan]]:
-
 > Rodents outside the city ruining farms. Massive, unnatural looking monsters, creatures, and critters are seen in the farmlands of [[Campaigns/Under The Ash/Locations/Evermore/The Vel’Therin Expanse/Vel Rau'dan/index|Vel Rau'dan]]. 50g for each body brought back
-
 ## Rewards
-
 - 50g per body
-
 ## Objectives
-
 - [x] Find and kill the monsters/creatures in the farms south of [[Campaigns/Under The Ash/Locations/Evermore/The Vel’Therin Expanse/Vel Rau'dan/index|Vel Rau'dan]]
 - [x] Bring their bodies back as proof

@@ -11,7 +11,6 @@ tags:
 ---
 
 ## Description
-
 A jungle that breathes, where every root, spirit, and shadow moves with a single pulse.
 
 - [[Quetz'Moktal]] rises in living harmony, ruled by the will of spirits through the Empress and the [[Living Choir]]

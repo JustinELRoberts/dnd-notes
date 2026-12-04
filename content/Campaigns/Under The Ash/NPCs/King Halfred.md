@@ -14,9 +14,6 @@ tags:
 ---
 
 ## Description
-
 A king we know almost nothing about. He supposedly had the statue of [[Sable Dawnwick]] made that we found in [[The Piper]]'s basement under [[The South Tavern]] in [[16-Killing The Piper#The aftermath]].
-
 ## Motivations
-
 - TBD

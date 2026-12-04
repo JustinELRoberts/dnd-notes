@@ -9,5 +9,4 @@ tags:
 ---
 
 ## Description
-
 The arena in [[Campaigns/Under The Ash/Locations/Evermore/Virelya/Carrowyn/index|Carrowyn]].

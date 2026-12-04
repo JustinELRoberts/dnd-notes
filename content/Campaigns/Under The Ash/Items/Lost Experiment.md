@@ -8,9 +8,6 @@ tags:
 ---
 
 ## Description
-
 A scroll found at [[Thompson's Camp]]. [[Theodore Shellington|Theodore]] burned it before anyone [[Theratina]] could see it.
-
 ### Contents
-
-![[Campaigns/Under The Ash/Items/_img/Lost Experiment.png| center | 300]]
+![[/Campaigns/Under The Ash/Items/_img/Lost Experiment.png | center | 300]]

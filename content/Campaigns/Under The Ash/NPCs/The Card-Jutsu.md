@@ -13,9 +13,6 @@ tags:
 ---
 
 ## Description
-
 A man that we met at [[An Unnamed Tavern North of The Unnamed City]]. He _really_ likes card games (poker and war, at minimum). After playing a game of cards with him, he passed out and we stole [[Invisible Amulet]] from him.
-
 ## Motivations
-
-- To play a game of cards
+-  To play a game of cards

@@ -8,9 +8,6 @@ tags:
 ---
 
 ## Description
-
 A plant of beauty that existed during the reign of [[The Unknown]]; it used to bloom everywhere but is now believed to be extinct.
-
 ## Uses
-
 - We learned in [[02-The Hag#The Velvet Thorn Returns]] that it can be brewed into a potion which prevents anything feared

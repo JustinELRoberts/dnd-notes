@@ -11,7 +11,6 @@ tags:
 ---
 
 ## Map
-
 ```zoommap
 imageBases:
   - path: Campaigns/Under The Ash/Locations/_img/Vel Rau'dan Map.png
@@ -27,7 +26,5 @@ resizable: false
 render: canvas
 id: Vel Rau'dan-map
 ```
-
 ## Description
-
 The Crown of Thorns: half elf, half human. It is a kingdom of progress and heresy ruled by [[King Caelen Thorne]]: the man who ended the elven civil war with words instead of blades. However, peace is fragile.

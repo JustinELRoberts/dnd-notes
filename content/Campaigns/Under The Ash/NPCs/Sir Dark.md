@@ -13,9 +13,6 @@ tags:
 ---
 
 ## Description
-
 [[Bruce]] says he gave the dragon armor from [[10-Meeting Rithas#At the betting till]] to him ([[17-In Theratinas Head#Bruce shows up]]). Bruce first called him "Sir"; he goes by Sir Dark. "He had a very, very thick mustache."
-
 ## Motivations
-
 - TBD

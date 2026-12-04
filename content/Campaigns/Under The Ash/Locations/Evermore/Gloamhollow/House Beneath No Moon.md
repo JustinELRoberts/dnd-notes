@@ -9,5 +9,5 @@ tags:
 ---
 
 ## Description
-
 A city in [[Campaigns/Under The Ash/Locations/Evermore/Gloamhollow/index|Gloamhollow]]. Some believe the house holds a door to something sealed long ago, a place no one should ever reach.
+

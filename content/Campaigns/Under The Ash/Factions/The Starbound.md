@@ -9,5 +9,4 @@ tags:
 ---
 
 ## Description
-
 One of the three [[Magic Guilds]]. We know nothing else about them yet.

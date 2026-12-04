@@ -8,9 +8,6 @@ tags:
 ---
 
 ## Description
-
 A silver-ish potion contained in one of the [[Three Mysterious Vials]].
-
 ## Uses
-
 - Turns any ordinary plant into a [[Velvet Thorn]].

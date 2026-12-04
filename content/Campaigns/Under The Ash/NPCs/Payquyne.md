@@ -13,9 +13,6 @@ tags:
 ---
 
 ## Description
-
 We learned in [[The Grindledark Journal]] that the writer fell in love with her and together they birth the [[Scary Frankenstein Guy]] (before he becomes scary).
-
 ## Motivations
-
 - TBD

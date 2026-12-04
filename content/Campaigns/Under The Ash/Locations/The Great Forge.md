@@ -9,5 +9,4 @@ tags:
 ---
 
 ## Description
-
 A forge in [[The Obsidian Mountains]] where [[Jimmothy]] was made ([[17-In Theratinas Head#Next steps]]). Its smith challenges people to see whether they're worthy of the items. [[Raelor]] is looking for a shield.

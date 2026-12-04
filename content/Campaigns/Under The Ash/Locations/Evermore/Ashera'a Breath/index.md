@@ -10,10 +10,9 @@ tags:
 ---
 
 ## Description
-
 A vast desert of shifting dunes and burning winds, said to be the final breath of a forgotten god.
 
-- At its center stands [[Zar'Vasha]], sustained by the sacred waters of the [[Mirrorheart]]
+- At its center stands [[Zar'Vasha]], sustained by the sacred waters of the [[Mirrorheart]] 
 - The [[Sapphire Circle]] rules through control of water, magic, and trade, guarding secrets beneath the surface of the lake
 - The [[Mirrorheart]] reflects things that are not there, and some believe something sleeps beneath its endless depth
 

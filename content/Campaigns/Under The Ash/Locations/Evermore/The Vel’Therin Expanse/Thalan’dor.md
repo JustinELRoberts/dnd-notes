@@ -11,5 +11,4 @@ tags:
 ---
 
 ## Description
-
 The Verdant Realm, where the forest itself breathes and listens, its druids keeping uneasy peace with the roots that move beneath their feet.

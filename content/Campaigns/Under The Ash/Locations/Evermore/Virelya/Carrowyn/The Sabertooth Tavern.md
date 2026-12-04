@@ -10,7 +10,6 @@ tags:
 ---
 
 ## Map
-
 ```zoommap
 imageBases:
   - path: Campaigns/Under The Ash/Locations/_img/The Sabertooth Tavern Map.png
@@ -26,12 +25,9 @@ resizable: false
 render: canvas
 id: The Sabertooth Tavern-map
 ```
-
 ## Description
-
 A tavern in [[Campaigns/Under The Ash/Locations/Evermore/Virelya/Carrowyn/index|Carrowyn]], run by [[Sir Cornelius V|Sir Cornelius]] and his bird [[Bird]].
 The sign out front gives the instructions for the portal:
-
 > Circle full of sugar
 > Pocket full of dough
 > Pat on a head

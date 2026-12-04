@@ -9,7 +9,6 @@ tags:
 ---
 
 ## Map
-
 ```zoommap
 imageBases:
   - path: Campaigns/Under The Ash/Locations/_img/Potitor's Tower.jpeg
@@ -25,7 +24,5 @@ resizable: false
 render: canvas
 id: Potitor's Tower-map
 ```
-
 ## Description
-
 The home of [[Potitor Bongo]], near [[Campaigns/Under The Ash/Locations/Evermore/The Twin Veins/Greythorne/index|Greythorne]].

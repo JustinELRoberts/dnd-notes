@@ -10,7 +10,6 @@ tags:
 ---
 
 ## Map
-
 ```zoommap
 imageBases:
   - path: Campaigns/Under The Ash/Locations/_img/Dimensional Blue Arena Map.png
@@ -26,8 +25,6 @@ resizable: false
 render: canvas
 id: some dimensional blue arena-map
 ```
-
 ## Description
-
 When [[Roz Rozum|Roz]] slept with the [[Diamond of 20 Monsters]] during [[00-First Session]], he had a dream he was here; perhaps this is where [[The Awakening]] is dwelling/imprisoned?
 [[Callie Dawnsong|Cal]] saw it again in [[13-Full Moon#The full moon]]. While [[Roz Rozum|Roz]] was out of control in his [[weretiger]] form, his soul was here.

@@ -10,7 +10,6 @@ tags:
 ---
 
 ## Map
-
 ```zoommap
 imageBases:
   - path: Campaigns/Under The Ash/Locations/_img/An Unnamed Tavern North of The Unnamed City.png
@@ -26,7 +25,5 @@ resizable: false
 render: canvas
 id: An Unnamed Tavern North of The Unnamed City-map
 ```
-
 ## Description
-
 A tavern which either has no name, or at minimum has no sign out front with its name on it. It is staffed by [[Asia]]. It is a humble building standing at only one story with no inn attached. Out back (the north side) there is a stables.

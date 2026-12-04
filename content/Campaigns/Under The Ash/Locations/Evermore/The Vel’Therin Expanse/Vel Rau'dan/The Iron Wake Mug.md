@@ -9,7 +9,6 @@ tags:
 ---
 
 ## Map
-
 ```zoommap
 imageBases:
   - path: Campaigns/Under The Ash/Locations/_img/The Iron Wake Mug Map.png
@@ -25,7 +24,5 @@ resizable: false
 render: canvas
 id: The Iron Wake Mug-map
 ```
-
 ## Description
-
 An inn on the outskirts of [[Campaigns/Under The Ash/Locations/Evermore/The Vel’Therin Expanse/Vel Rau'dan/index|Vel Rau'dan]], staffed by [[Iron Wake Mug Barkeep]]

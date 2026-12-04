@@ -10,7 +10,6 @@ tags:
 ---
 
 ## Map
-
 ```zoommap
 imageBases:
   - path: Campaigns/Under The Ash/Locations/_img/Evermore Map.png
@@ -25,7 +24,5 @@ height: 532px
 resizable: false
 id: Evermore-map
 ```
-
 ## Description
-
 The world as we know it.

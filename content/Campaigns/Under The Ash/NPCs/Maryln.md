@@ -13,11 +13,8 @@ tags:
 ---
 
 ## Description
-
 - In [[03-Battle Toads#In the Lair]], [[The Hag|The Hag]] tells us:
-  - "When she couldn't find true love, I offered her a way to get rid of the pain. And I did. I ended her life."
-  - She also supposedly had a wonderful voice
-
+	- "When she couldn't find true love, I offered her a way to get rid of the pain. And I did. I ended her life."
+	- She also supposedly had a wonderful voice
 ## Motivations
-
 - She is dead

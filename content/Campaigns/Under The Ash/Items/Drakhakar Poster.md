@@ -8,9 +8,6 @@ tags:
 ---
 
 ## Description
-
 A poster we found at [[Thompson's Camp]] with [[Drakhakar]] on it.
-
 ### Contents
-
-![[Campaigns/Under The Ash/Items/_img/Drakhakar Poster.png| center | 500]]
+![[/Campaigns/Under The Ash/Items/_img/Drakhakar Poster.png | center | 500]]

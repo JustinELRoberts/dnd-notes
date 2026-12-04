@@ -9,5 +9,4 @@ tags:
 ---
 
 ## Description
-
 A city in [[Campaigns/Under The Ash/Locations/Evermore/The Greenwood Accord/index|The Greenwood Accord]].

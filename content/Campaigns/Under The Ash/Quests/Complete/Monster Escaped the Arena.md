@@ -12,17 +12,13 @@ tags:
 ---
 
 ## Description
-
 From the job board of [[The Citadel of Vel Rau'dan]]:
-
 > Monster escaped: a B-tier monster has escaped the [[Arena of Vel'Therin Expanse]] and is hiding somewhere outside of [[Campaigns/Under The Ash/Locations/Evermore/The Vel’Therin Expanse/Vel Rau'dan/index|Vel Rau'dan]]. Elimination is 1000g person. to bring it in alive, each person gets 5000g
 
 ## Rewards
-
 - 1000g per person if kill it
 - 5000g per person if we bring it in alive
-
 ## Objectives
-
 - [x] Capture or kill the monster
 - [x] Bring it (or its remains) back to the [[Arena of Vel'Therin Expanse]]
+ 

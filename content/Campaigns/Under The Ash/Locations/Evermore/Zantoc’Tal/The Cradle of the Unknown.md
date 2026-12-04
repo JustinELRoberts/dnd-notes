@@ -10,5 +10,4 @@ tags:
 ---
 
 ## Description
-
 Is this the tomb where [[The Unknown]] is locked away?

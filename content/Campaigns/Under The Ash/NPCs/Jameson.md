@@ -13,9 +13,6 @@ tags:
 ---
 
 ## Description
-
 The older gentleman who runs the stables of [[Campaigns/Under The Ash/Locations/Evermore/The Vel’Therin Expanse/Vel Rau'dan/index|Vel Rau'dan]]. He rents and sells horses, donkeys, moose, and unicorns. We bought our mounts from him in [[11-Land Mermaid#At the stables of Vel Rau'dan]].
-
 ## Motivations
-
 - TBD

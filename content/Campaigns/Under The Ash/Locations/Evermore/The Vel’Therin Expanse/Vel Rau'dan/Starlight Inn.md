@@ -10,7 +10,6 @@ tags:
 ---
 
 ## Map
-
 ```zoommap
 imageBases:
   - path: Campaigns/Under The Ash/Locations/_img/Starlight Inn.png
@@ -26,7 +25,5 @@ resizable: false
 render: canvas
 id: Vel Rau'dan-map
 ```
-
 ## Description
-
 A small, relatively quiet inn in [[Campaigns/Under The Ash/Locations/Evermore/The Vel’Therin Expanse/Vel Rau'dan/index|Vel Rau'dan]]

@@ -10,5 +10,4 @@ tags:
 ---
 
 ## Description
-
 A mage tower in [[Campaigns/Under The Ash/Locations/Evermore/Iskar’Thul/index|Iskar’Thul]].

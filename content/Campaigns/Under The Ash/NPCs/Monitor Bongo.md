@@ -13,12 +13,8 @@ aliases:
 tags:
 ---
 
-![[Campaigns/Under The Ash/NPCs/_img/Armor Bongo.png| center | 300]]
-
+![[/Campaigns/Under The Ash/NPCs/_img/Armor Bongo.png | center | 300]]
 ## Description
-
 A red [[tiefling]].
-
 ## Motivations
-
 - TBD

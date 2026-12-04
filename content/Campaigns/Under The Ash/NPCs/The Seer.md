@@ -14,9 +14,6 @@ tags:
 ---
 
 ## Description
-
 Her hair is dreadlock-filled and around her neck she wears an amulet with the skull of a crow on it.
-
 ## Motivations
-
-- TBD
+-  TBD

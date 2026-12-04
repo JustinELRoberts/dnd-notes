@@ -12,13 +12,9 @@ tags:
 ---
 
 ## Description
-
 [[Bruce|Bruce]] said he will give us each 1000G if we are able to kill [[The Hag|The Hag]]. She is supposedly very powerful, though; we need to presumably get significantly stronger first.
-
 ## Rewards
-
 - 1000G each
-
 ## Objectives
-
 - [x] Kill [[The Hag|The Hag]]
+ 

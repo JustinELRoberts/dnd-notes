@@ -13,12 +13,8 @@ aliases:
 tags:
 ---
 
-![[Campaigns/Under The Ash/NPCs/_img/Purple Bongo.png| center | 300]]
-
+![[/Campaigns/Under The Ash/NPCs/_img/Purple Bongo.png | center | 300]]
 ## Description
-
 A purple [[tiefling]] and member of the [[The Bongos|Bongo]] family.
-
 ## Motivations
-
 - TBD

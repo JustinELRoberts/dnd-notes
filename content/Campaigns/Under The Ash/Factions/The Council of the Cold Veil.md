@@ -12,9 +12,6 @@ tags:
 ---
 
 ## Description
-
 A group of [[sorcerer-xphb|Sorcerer]]s and [[Mechanics/CLI/bestiary/undead/lich|Lich]]es who rule [[Eira-Kaldran]] and believe knowledge must be preserved, even when it burns the soul.
-
 ## What we know
-
 - [[Gale]] is supposedly a member, perhaps high ranking, of a group that splintered off from them ([[15-Joining Forces]])

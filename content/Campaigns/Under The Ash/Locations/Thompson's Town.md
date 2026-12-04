@@ -9,7 +9,6 @@ tags:
 ---
 
 ## Map
-
 ```zoommap
 imageBases:
   - path: Campaigns/Under The Ash/Locations/_img/Thompson's Town Map.png
@@ -25,7 +24,5 @@ resizable: false
 render: canvas
 id: Thompson's Town-map
 ```
-
 ## Description
-
 A town a few miles north of [[Thompson's Camp]]. While [[Thompson]] lived, the inhabitants were under his control.

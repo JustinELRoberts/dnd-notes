@@ -15,13 +15,9 @@ End Day: 2
 ---
 
 ## Summary
-
 During a caravan journey to [[The Unnamed City]], the party witnessed a mysterious courier be executed by a stitched-together agent of [[The Awakening]] who then seized a massive red diamond from his body. A note on the courier revealed his mission to deliver the artifact to the [[Caer Thalor]] to be locked away by [[The Council of the Cold Veil]]. After a battle where the party cut the limbs off of and buried the Awakening agent alive (who later miraculously regenerated), they recovered a [[notebook with a sleeping face on its cover|notebook with a sleeping face on its cover]]. By using the red diamond as a key, they unlocked the book to reveal it describes the [[Diamond of 20 Monsters]], an army-summoning tool used by [[The Unknown]]. The party successfully smuggled the artifact and their new guide, [[Theratina]], through [[The Unnamed City]]'s border, heading north just as regional tensions between [[The Council of the Cold Veil]] and [[Campaigns/Under The Ash/Locations/Evermore/Karvok Thuldor/index|Karvok Thuldor]] push the land toward open war.
-
 ## Events
-
 ### Journey to The Unnamed City
-
 - Begins on a cart passage to [[The Unnamed City]].
 - Starting at [[Zar'Vasha]] in the morning, the 5 party members getting onto that caravan.
 - A few hours into our travel (still in the desert), a [[Deliverer of Diamond of 20 Monsters|hooded, masked man]] joins us.
@@ -31,9 +27,7 @@ During a caravan journey to [[The Unnamed City]], the party witnessed a mysterio
 - [[Raelor]] notices he is tightly clutching his bag, and inside it is some sort of gem.
 
 ---
-
 ### The Ambush and the Stitched Agent
-
 - A few hours later again and the cart stops abruptly.
 - [[Roz Rozum|Roz]] puts the man to [[sleep-xphb|Sleep]].
 - [[Yharov Stonebrow|Yharov]] takes the masked man's bag.
@@ -54,9 +48,7 @@ During a caravan journey to [[The Unnamed City]], the party witnessed a mysterio
 - He simply walks away; everyone is afraid to stop him.
 
 ---
-
 ### Investigation and Pursuit
-
 - The dead body of the first masked man (the 19yo boy) had: 1P, 35G; a broken (requires repair; not just attunement) [[ring-of-spell-storing]]; and a note.
 - The note reads: "You must hurry. Bring the artifact to the [[Caer Thalor]] so that we can lock it in the vault. We have more to collect before him. He is the last one".
 - It is signed the Minister of [[The Council of the Cold Veil]].
@@ -67,9 +59,7 @@ During a caravan journey to [[The Unnamed City]], the party witnessed a mysterio
 - We recognize the plant as a [[Velvet Thorn]].
 
 ---
-
 ### Battle with the Stitched Agent
-
 - Because we have cover and high ground, [[Raelor]] secretly attacks him using [[concealed-shot-valdaspire24|Concealed Shot]].
 - The shot moves his mask, revealing that he may just be a normal man (also a 15 hit).
 - This gives us the courage to fight him for real.
@@ -83,9 +73,7 @@ During a caravan journey to [[The Unnamed City]], the party witnessed a mysterio
 - Each of his limbs on the ground appear to be of a different species, are purified, and are still moving despite not being attached to his body.
 
 ---
-
 ### Burying the Stitched Agent
-
 - His face and torso is [[human-xphb|Human]] boy but has the limbs of a [[dragonborn-xphb|Dragonborn]], [[elf-xphb|Elf]], [[drow|Drow]], and one other that I missed.
 - He claims he was created to kill [[The Unknown]] and claims he will not pronounce the name of his creator in front of mortals.
 - We (IRL) are skeptical of this claim given [[The Awakening]] symbol he is wearing.
@@ -98,18 +86,14 @@ During a caravan journey to [[The Unnamed City]], the party witnessed a mysterio
 - [[Roz Rozum|Roz]] uses [[mold-earth-xge|Mold Earth]] to bury his torso and head alive.
 
 ---
-
 ### The Artifact Notebook and Vials
-
 - In his bag, we find a [[notebook with a sleeping face on its cover|notebook with a sleeping face on its cover]] and [[Three Mysterious Vials]] all containing different liquids.
 - Vials include: A purple one that transformed the plant; a silvery one with transmutation magic; and a green one with necromancy magic.
 - [[Theodore Shellington|Theodore]] takes the spell components and mask.
 - Someone plucks the plant and it is still alive and moving post plucking.
 
 ---
-
 ### Arrival at The Unnamed City
-
 - We arrive at [[The Unnamed City]] (the southeastern corner).
 - In the center is a small, prospering city that grants passage to the other side.
 - The water isnt very deep; we could swim through in a day.
@@ -120,9 +104,7 @@ During a caravan journey to [[The Unnamed City]], the party witnessed a mysterio
 - The girl leaves despite us offering for her to stay with us; she is not very trusting.
 
 ---
-
 ### Unlocking the Notebook
-
 - We begin investigating the [[notebook with a sleeping face on its cover|notebook with a sleeping face on its cover]].
 - There are multiple riddles to unlock it: first riddle answer "death"; second riddle incorrect answer "time" (red line appears); second try "the unknown"; third riddle answer "hope".
 - The pages of the book are blank; [[Roz Rozum|Roz]] casts [[see-invisibility-xphb|See Invisibility]] but it does nothing.
@@ -135,9 +117,7 @@ During a caravan journey to [[The Unnamed City]], the party witnessed a mysterio
 - [[Theodore Shellington|Theodore]] hides the book amongst his other books in his bag; [[Roz Rozum|Roz]] puts the diamond in his bag.
 
 ---
-
 ### Discoveries and Nightmares
-
 - We search the hideout and find: 10 GP (we do not take it); a map of [[Campaigns/Under The Ash/Locations/Evermore/index|Evermore]] with [[Mazca’Tan]] circled; and three of her poorly rendered drawings.
 - Drawings: her with two older lizard folk; a dark evil shadow with dark, amethyst like eyes; and her walking alone.
 - Because [[Roz Rozum|Roz]] is carrying the diamond, he has a nightmare in some [[The Unknown's Prison]] where some large demon with red eyes says to him, "Give me back what is rightfully mine!".
@@ -150,9 +130,7 @@ During a caravan journey to [[The Unnamed City]], the party witnessed a mysterio
 - The head is gone from [[Avenj]]'s bag, but the diamond and book remain.
 
 ---
-
 ### Passage to the North
-
 - [[Roz Rozum|Roz]] finds the little girl on the beach and asks her where the nearest library is (in the inner city).
 - When asked where her parents are, she simply leaves.
 - She later returns and [[Yharov Stonebrow|Yharov]] gives her a doll he knit; she offers to take us to the library.

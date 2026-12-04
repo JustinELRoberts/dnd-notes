@@ -9,5 +9,4 @@ tags:
 ---
 
 ## Description
-
 A forge in [[Campaigns/Under The Ash/Locations/Evermore/The Vel’Therin Expanse/Vel Rau'dan/index|Vel Rau'dan]].

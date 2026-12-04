@@ -14,12 +14,8 @@ Factions:
 tags:
 ---
 
-![[Campaigns/Under The Ash/NPCs/_img/Barbara Bongo.png| center | 300]]
-
+![[/Campaigns/Under The Ash/NPCs/_img/Barbara Bongo.png | center | 300]]
 ## Description
-
 An artist and one of [[The Bongos]].
-
 ## Motivations
-
 - She just wants to make art

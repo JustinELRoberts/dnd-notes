@@ -13,9 +13,6 @@ tags:
 ---
 
 ## Description
-
 The shopkeeper in [[The Gilded Sigil]]
-
 ## Motivations
-
 - TBD

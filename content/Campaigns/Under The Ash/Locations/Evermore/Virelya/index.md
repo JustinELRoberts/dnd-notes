@@ -11,7 +11,6 @@ tags:
 ---
 
 ## Description
-
 A land locked in eternal autumn, where decay is sacred and endings are honored above all things.
 
 - [[Campaigns/Under The Ash/Locations/Evermore/Virelya/Carrowyn/index|Carrowyn]] stands within the [[Elder Husk]], a hollow tree that watches over a people who live by memory and ritual

@@ -8,14 +8,11 @@ tags:
 ---
 
 ## Description
-
 A children's book.
-
 ## Contents
-
 Once upon a time, in the shining city of Vel Rau’dan, there lived a great Elven King.
 
-He was strong. Stronger than any king before him.\
+He was strong. Stronger than any king before him.  
 He could fight monsters, protect his people, and even stand against the terrible The Unknown.
 
 But his strength came from a secret.
@@ -30,7 +27,7 @@ The king agreed, thinking he would never have a child.
 
 And so, with that power, he fought and drove back the darkness. He became a hero, and then a king. But he made a choice.
 
-He would never marry.\
+He would never marry.  
 He would never have children.
 
 That way, he would never have to keep the witch’s bargain.
@@ -73,8 +70,8 @@ The king called for suitors from across the land, hoping to find someone worthy�
 
 But Aelira did not want any of them.
 
-Princes came.\
-Lords came.\
+Princes came.  
+Lords came.  
 Warriors came.
 
 She turned them all away.
@@ -99,15 +96,15 @@ For the first time.
 
 The king refused him.
 
-A human?\
-To marry his daughter?\
+A human?  
+To marry his daughter?  
 Never.
 
 But Aelira would not change her mind.
 
 So the king made a decree.
 
-“If you wish to marry my daughter,” he said,\
+“If you wish to marry my daughter,” he said,  
 “You must prove you are worthy.”
 
 And so began the Three Trials.
@@ -156,8 +153,8 @@ But peace did not last.
 
 From the wild lands of Thalan’dor, an army marched.
 
-They saw weakness.\
-They saw opportunity.\
+They saw weakness.  
+They saw opportunity.  
 They came to take the throne.
 
 ---
@@ -170,7 +167,7 @@ But Caelen did not run.
 
 He stood before them, sword in hand, and spoke.
 
-Not with anger.\
+Not with anger.  
 Not with fear.
 
 But with truth.
@@ -213,5 +210,5 @@ And that is how King Caelen Thorne became…
 
 And if you listen closely, deep in the forests and cities of the world, you might still hear the story told to children:
 
-That strength is not always born…\
+That strength is not always born…  
 Sometimes, it is chosen.

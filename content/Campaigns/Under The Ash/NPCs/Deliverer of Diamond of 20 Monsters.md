@@ -14,9 +14,6 @@ tags:
 ---
 
 ## Description
-
 A mysterious young man who joined our caravan on our travels from [[Zar'Vasha]] to [[The Unnamed City]]. On the way there, he was killed by the [[Scary Frankenstein Guy|stitched boy]], at which point it was revealed that he was carrying the note documented in [[Diamond of 20 Monsters Delivery]].
-
 ## Motivations
-
-- He is dead
+-  He is dead

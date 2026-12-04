@@ -9,5 +9,4 @@ tags:
 ---
 
 ## Description
-
 Any job taken from a quest board is considered a guild board. We can complete the job and receive our rewards anywhere there is a guild or citadel.

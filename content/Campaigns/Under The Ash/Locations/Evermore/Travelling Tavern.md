@@ -9,7 +9,6 @@ tags:
 ---
 
 ## Description
-
 A flying ship tavern that travels between regions, stopping at 5 or 6 locations a year for 1 week to 1 month each. A safe way to travel, since it flies above the danger.
 
 [[Jimmothy]] mentioned there is one near [[Mazca’Tan]].

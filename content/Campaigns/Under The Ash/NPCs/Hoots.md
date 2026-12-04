@@ -13,5 +13,4 @@ tags:
 ---
 
 ## Description
-
 [[Theodore Shellington|Theodore]]'s familiar.

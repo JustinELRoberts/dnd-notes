@@ -8,11 +8,8 @@ tags:
 ---
 
 ## Description
-
 A journal (written in Elvish) with a lock on the front which seems to simply cut off whatever is inserted and unlock after it is done (tested only with a bone finger [[Avenj]] had lying around). The final few pages are missing.
-
 ## Raw Contents
-
 ```txt
 I have done it. I have done what they all said could not be done. I write this with trembling hands not from fear but from the weight of what I now hold within my grasp. The vessel is real. Not theory, not scripture, not the broken ramblings of those who came before me. It breathes in concept. It waits. It calls to something beyond this world and I know, I know in the marrow of my being, that I have touched the edge of my master.
 

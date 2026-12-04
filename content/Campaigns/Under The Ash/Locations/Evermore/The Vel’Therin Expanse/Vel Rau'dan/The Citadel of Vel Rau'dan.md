@@ -10,5 +10,4 @@ tags:
 ---
 
 ## Description
-
 Some notable building which includes a [[Quest Giver Guild]] job board.

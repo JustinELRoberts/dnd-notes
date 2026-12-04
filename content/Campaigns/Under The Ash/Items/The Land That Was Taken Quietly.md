@@ -8,10 +8,7 @@ tags:
 ---
 
 ## Description
-
 A book [[Iron Wake Mug Barkeep|Diana]] gave [[Raelor]] in [[06-Getting Rich#Raelor's conversation with Diana]]. She handed it over after he explained what we know about [[Theratina]] growing.
 It tells a story very close to [[Theratina]]'s, parent's death and all.
-
 ## Uses
-
 - TBD

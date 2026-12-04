@@ -8,9 +8,6 @@ tags:
 ---
 
 ## Description
-
 An ancient seal used long ago to lock away a catastrophic entity.
-
 ## Uses
-
 - TBD

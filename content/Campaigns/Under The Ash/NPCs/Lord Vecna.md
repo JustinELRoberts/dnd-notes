@@ -14,9 +14,6 @@ tags:
 ---
 
 ## Description
-
 Is "called upon" by one of the [[Three Mysterious Vials]] (the green one). [[The Unknown]] stole his hand and eye.
-
 ## Motivations
-
 - TBD

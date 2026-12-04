@@ -10,5 +10,4 @@ tags:
 ---
 
 ## Description
-
 A [[tiefling]] family we met in the [[Hay District]] in [[08-One Shot Ale Hunt]].

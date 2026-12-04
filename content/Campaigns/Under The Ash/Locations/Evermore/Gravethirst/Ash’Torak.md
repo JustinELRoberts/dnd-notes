@@ -10,5 +10,4 @@ tags:
 ---
 
 ## Description
-
 The capital of [[Campaigns/Under The Ash/Locations/Evermore/Gravethirst/index|Gravethirst]], built within the skeleton of a fallen titan and ruled by the [[War Circle]]. Something of [[The Unknown]] may still remain beneath it.

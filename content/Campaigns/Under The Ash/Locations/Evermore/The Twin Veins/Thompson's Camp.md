@@ -9,7 +9,6 @@ tags:
 ---
 
 ## Map
-
 ```zoommap
 imageBases:
   - path: Campaigns/Under The Ash/Locations/_img/Thompson's Camp Map.png
@@ -25,7 +24,5 @@ resizable: false
 render: canvas
 id: Thompson's Camp-map
 ```
-
 ## Description
-
 [[Thompson]]'s camp.

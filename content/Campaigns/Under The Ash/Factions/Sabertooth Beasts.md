@@ -9,9 +9,7 @@ tags:
 ---
 
 ## Description
-
 The three factions of [[werewolf|werewolves]]:
-
 - [[The Old Laws]]
 - [[The Red Maw]]
 - [[The Dark Beasts]]

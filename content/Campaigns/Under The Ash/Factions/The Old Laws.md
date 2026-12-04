@@ -9,5 +9,4 @@ tags:
 ---
 
 ## Description
-
 One of the three [[Sabertooth Beasts]] factions. Exists "to the south" (whether this means south of [[Campaigns/Under The Ash/Locations/Evermore/The Vel’Therin Expanse/Vel Rau'dan/index|Vel Rau'dan]] or south globally is currently unclear).

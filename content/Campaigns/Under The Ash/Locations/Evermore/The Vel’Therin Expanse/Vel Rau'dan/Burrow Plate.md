@@ -9,5 +9,4 @@ tags:
 ---
 
 ## Description
-
 A massive armor building with a tiny shack-like upper section in [[Campaigns/Under The Ash/Locations/Evermore/The Vel’Therin Expanse/Vel Rau'dan/index|Vel Rau'dan]]. The shopkeeper is [[Pip]].

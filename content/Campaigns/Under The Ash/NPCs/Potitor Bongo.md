@@ -14,12 +14,8 @@ Factions:
 tags:
 ---
 
-![[Campaigns/Under The Ash/NPCs/_img/Potitor Bongo.png| center | 300]]
-
+![[/Campaigns/Under The Ash/NPCs/_img/Potitor Bongo.png | center | 300]]
 ## Description
-
 One of [[The Bongos]] who brews the "best ale ever made".
-
 ## Motivations
-
 - TBD

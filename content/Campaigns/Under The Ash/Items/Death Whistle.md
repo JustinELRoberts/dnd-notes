@@ -8,9 +8,6 @@ tags:
 ---
 
 ## Description
-
 A type of rum.
-
 ## Uses
-
 - After drinking some, you burp a small amount of fire

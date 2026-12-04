@@ -12,7 +12,6 @@ tags:
 ---
 
 ## Description
-
 A group in direct opposition to [[The Silent Fist]]. Members of this group bear similar badges but wear hoods of differing colors which represent their role:
 
 - Black = assassins

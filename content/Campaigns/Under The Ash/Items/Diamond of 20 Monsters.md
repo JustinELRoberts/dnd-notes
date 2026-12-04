@@ -11,10 +11,7 @@ tags:
 ---
 
 ## Description
-
 One of the [[12 Artifacts]] and is a massive red diamond. According to the [[notebook with a sleeping face on its cover|notebook with a sleeping face on its cover]], "this artifact was used by [[The Unknown]] to bring 20 hideous monsters (its army) only to be slain by [[The Grindledarks|Grindledarks]]".
-
 ## Uses
-
 - When inserted into the [[notebook with a sleeping face on its cover|notebook with a sleeping face on its cover]], it rendered the text shown above
 - Can it be used to Respawn the [[20 Monsters]]?

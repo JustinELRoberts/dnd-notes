@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-11-19T22:49:55.808Z
-modified: 2026-12-03T22:43:39.118Z
-published: 2026-12-03T22:43:39.118Z
+modified: 2026-12-03T23:23:13.026Z
+published: 2026-12-03T23:23:13.026Z
 Date: 2026-11-19
 Party:
   - "[[Callie Dawnsong|Cal]]"
@@ -90,7 +90,6 @@ Still trapped in [[Theratina]]'s mind, we watched [[The Lesser Man]] pull anothe
 - Meanwhile, in the bone pit, we have to dig around to find a key to unlock a chest we found
 - [[Raelor]] appears as we find it
 - The key opens a chest, and inside [[Theratina's Drawing|a drawing]]
-	- 
 - We put the drawing back in the chest and hide the key again
 	- We bury it 5 feet underground beneath the nearby water
 #### Waking up
@@ -102,7 +101,8 @@ Still trapped in [[Theratina]]'s mind, we watched [[The Lesser Man]] pull anothe
 - He tells us we were asleep for 2 days
 - [[Theratina]] claims her dream was something simple and nice
 - Separately, [[Callie Dawnsong|Cal]] explains to [[Ferrar]] what happened
-- [[Theratina]] also mentions she stole many [[potion-of-water-breathing|Potion of Water Breathing]] from a shop in [[Campaigns/Under The Ash/Locations/Evermore/The Vel’Therin Expanse/Vel Rau'dan/index|Vel Rau'dan]]
-	- She also claims she stole 5000g from each person in the other party
+- [[Theratina]] also mentions she stole 6 [[potion-of-water-breathing|Potion of Water Breathing]] from a shop in [[Campaigns/Under The Ash/Locations/Evermore/The Vel’Therin Expanse/Vel Rau'dan/index|Vel Rau'dan]]
+	- She also claims she stole 1000g from each person in both parties
+	- She then had to leave it behind as she also stole a bunch of gems (5000g worth)
 - As we wrap up, we realize we are above the sea south of [[Campaigns/Under The Ash/Locations/Evermore/Virelya/Carrowyn/index|Carrowyn]]
 	- Below us, presumably, is [[El Ferris|The Underwater City]]

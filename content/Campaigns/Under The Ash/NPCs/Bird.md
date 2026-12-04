@@ -13,5 +13,4 @@ tags:
 ---
 
 ## Description
-
 [[Sir Cornelius V|Sir Cornelius]]'s pet bird at [[The Sabertooth Tavern]]. Its name is Bird.

@@ -13,9 +13,6 @@ tags:
 ---
 
 ## Description
-
 The leader of [[The Dark Beasts]]
-
 ## Motivations
-
 - TBD

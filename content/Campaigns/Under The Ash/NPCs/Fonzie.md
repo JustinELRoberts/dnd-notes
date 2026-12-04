@@ -13,10 +13,8 @@ tags:
 ---
 
 ## Description
-
 A giant [[bugbear-mpmm|Bugbear]] that works at the counter of the expensive shop near the north port of [[The Unnamed City]] which we visited at the end of [[00-First Session]].
 
 ## Motivations
-
 - He wanted [[Theodore Shellington|Theodore]] to try a magic mushroom
-  - He gave [[Theodore Shellington|Theodore]] 2 pouches of expensive tobacco to do so
+	- He gave [[Theodore Shellington|Theodore]] 2 pouches of expensive tobacco to do so

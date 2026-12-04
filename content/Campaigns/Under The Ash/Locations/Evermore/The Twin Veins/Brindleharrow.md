@@ -9,5 +9,4 @@ tags:
 ---
 
 ## Description
-
 An elven holding where magic still clings to the soil. Crops whisper, glow beneath the moon, and sometimes they speak

@@ -13,9 +13,6 @@ tags:
 ---
 
 ## Description
-
 Probably [[Theratina]]'s mother or other relative. We found her clothes in [[The Hag's Lair]], implying she was one of [[The Hag]]'s victims (and is now dead).
-
 ## Motivations
-
 - TBD

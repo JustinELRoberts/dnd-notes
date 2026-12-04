@@ -12,7 +12,6 @@ tags:
 ---
 
 ## Description
-
 A land of bone and ash where death is not feared, but honored and remembered.
 
 - [[Ash’Torak]] stands within the skeleton of a fallen titan, ruled by the [[War Circle]] and the strength of bloodlines

@@ -16,12 +16,8 @@ Factions:
 tags:
 ---
 
-![[Campaigns/Under The Ash/NPCs/_img/Sir Onitor Bongo.png| center | 300]]
-
+![[/Campaigns/Under The Ash/NPCs/_img/Sir Onitor Bongo.png | center | 300]]
 ## Description
-
 A senile man; likely the eldest of [[The Bongos]].
-
 ## Motivations
-
 - He seems to just want respect

@@ -9,5 +9,4 @@ tags:
 ---
 
 ## Description
-
 Monsters spawned from the [[Diamond of 20 Monsters]].

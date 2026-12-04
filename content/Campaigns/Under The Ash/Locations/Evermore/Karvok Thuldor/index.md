@@ -11,7 +11,6 @@ tags:
 ---
 
 ## Description
-
 A land stripped of life, where stone and fire replaced all that once grew
 
 - [[Grumdur-Khaz]] stands unyielding, with [[Thuldarim]] carved into the mountain and lit by rivers of magma.

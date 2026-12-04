@@ -9,7 +9,6 @@ tags:
 ---
 
 ## Map
-
 ```zoommap
 imageBases:
   - path: Campaigns/Under The Ash/Locations/_img/Hay District.png
@@ -25,7 +24,5 @@ resizable: false
 render: canvas
 id: Hay District-map
 ```
-
 ## Description
-
 An area in [[Campaigns/Under The Ash/Locations/Evermore/The Twin Veins/Greythorne/index|Greythorne]].

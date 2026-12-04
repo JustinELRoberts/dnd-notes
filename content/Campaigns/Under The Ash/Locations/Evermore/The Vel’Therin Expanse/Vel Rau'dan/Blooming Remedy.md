@@ -9,7 +9,6 @@ tags:
 ---
 
 ## Description
-
 A shop with vibrant colors staffed by a [[tiefling]] woman. On one wall is an assortment of petals that, when consumed, provide various buffs on a d100 roll:
 
 - 10: Permanently identifies common plants

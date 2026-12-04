@@ -12,13 +12,9 @@ aliases:
 tags:
 ---
 
-![[Campaigns/Under The Ash/NPCs/_img/The Realm Jumper.png| center | 300]]
-
+![[/Campaigns/Under The Ash/NPCs/_img/The Realm Jumper.png | center | 300]]
 ## Description
-
 Someone [[Eisuke]] recognized when he looked into [[The Mirror Of What Is]] in [[12-The Executioner#At The Crazy One's House]]. He didn't explain who they are.
 Given the mirror shows things as they truly are, whoever this is, that is their true form.
-
 ## Motivations
-
 - TBD

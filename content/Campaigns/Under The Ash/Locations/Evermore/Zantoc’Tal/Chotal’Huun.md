@@ -9,5 +9,4 @@ tags:
 ---
 
 ## Description
-
 A city in [[Campaigns/Under The Ash/Locations/Evermore/Zantoc’Tal/index|Zantoc’Tal]].

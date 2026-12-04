@@ -9,7 +9,6 @@ tags:
 ---
 
 ## Map
-
 ```zoommap
 imageBases:
   - path: Campaigns/Under The Ash/Locations/_img/The Hag's Lair Map.png
@@ -25,7 +24,5 @@ resizable: false
 render: canvas
 id: The Hag's Lair-map
 ```
-
 ## Description
-
 [[The Hag|The Hag]]'s Lair

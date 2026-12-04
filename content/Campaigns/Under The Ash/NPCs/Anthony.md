@@ -13,9 +13,6 @@ tags:
 ---
 
 ## Description
-
 An [[oni]] that was in [[The Hag's Lair]], which we killed.
-
 ## Motivations
-
 - It is now dead, but had the [[Symbol of the Unknown]] on its person

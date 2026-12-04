@@ -10,5 +10,4 @@ tags:
 ---
 
 ## Description
-
 An oasis city in [[Campaigns/Under The Ash/Locations/Evermore/Ashera'a Breath/index|Ashera'a Breath]].

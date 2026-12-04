@@ -8,17 +8,14 @@ tags:
 ---
 
 ## Description
-
 A letter that we found at the post office in [[Campaigns/Under The Ash/Locations/Evermore/The Vel’Therin Expanse/Vel Rau'dan/index|Vel Rau'dan]].
-
 ## Contents
-
 H. Grindledark,
 
 You will find three artifacts.
 
-The **Earrings of Control**.\
-The **Ring of Endless Power**.\
+The **Earrings of Control**.  
+The **Ring of Endless Power**.  
 The **Necklace of Life**.
 
 You will bring them together.

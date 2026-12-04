@@ -12,7 +12,6 @@ tags:
 ---
 
 ## Description
-
 A city in [[Campaigns/Under The Ash/Locations/Evermore/The Vel’Therin Expanse/index|Vel’Therin Expanse]]. [[Myrrh’s Hollow South]] sits south of it.
 
 This is where [[Theratina]]'s parents were killed. [[Raelor]] and [[Yharov Stonebrow|Yharov]] saw it in her memory in [[05-Shopping Spree#A conversation with Theratina]] — the village burnt to the ground, her parents dead outside their home, and a [[Mechanics/CLI/bestiary/fiend/night-hag|Night Hag]] teleporting away in disappointment.

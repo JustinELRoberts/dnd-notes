@@ -9,5 +9,4 @@ tags:
 ---
 
 ## Description
-
 A magical items shop in [[Campaigns/Under The Ash/Locations/Evermore/The Vel’Therin Expanse/Vel Rau'dan/index|Vel Rau'dan]]. The shopkeeper is [[Arveth]].

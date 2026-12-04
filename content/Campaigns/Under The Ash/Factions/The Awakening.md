@@ -10,5 +10,4 @@ tags:
 ---
 
 ## Description
-
 A cult that seeks to free [[The Unknown]] to wreck havoc on the world.

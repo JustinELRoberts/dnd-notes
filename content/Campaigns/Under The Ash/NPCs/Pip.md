@@ -13,9 +13,6 @@ tags:
 ---
 
 ## Description
-
 Shopkeeper at [[Burrow Plate]].
-
 ## Motivations
-
 - TBD

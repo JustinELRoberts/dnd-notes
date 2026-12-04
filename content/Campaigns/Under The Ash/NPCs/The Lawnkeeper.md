@@ -14,12 +14,9 @@ tags:
 ---
 
 ## Description
-
 Kept out back of [[The Laughing Root]]. The server said he "prefers them intoxicated" and pushed drinks on us first.
 He has no face and a slit throat oozing black blood. The mark of [[The Prophesizers]] is on his back. When we stepped outside, everyone inside the tavern vanished.
 The [[Water Hour Stone]] behind him is the match to the [[Water Symbol Stone]]. We took it and left.
 Four faceless creatures like him attacked us in the labyrinth in [[17-In Theratinas Head#In some labyrinth]] when [[The Lesser Man]] vanished.
-
 ## Motivations
-
 - TBD

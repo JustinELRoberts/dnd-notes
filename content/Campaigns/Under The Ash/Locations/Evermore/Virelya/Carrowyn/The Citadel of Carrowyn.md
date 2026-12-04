@@ -9,5 +9,4 @@ tags:
 ---
 
 ## Description
-
 The seat of [[King Valecrest|the King of Carrowyn]], in the southern and wealthiest section of [[Campaigns/Under The Ash/Locations/Evermore/Virelya/Carrowyn/index|Carrowyn]].

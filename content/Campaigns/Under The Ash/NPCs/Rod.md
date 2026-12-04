@@ -13,9 +13,6 @@ tags:
 ---
 
 ## Description
-
 A broad in the shoulders, beer-belly-filled, patchy beard-having [[halfling]] man who works in a real estate office in [[Campaigns/Under The Ash/Locations/Evermore/The Vel’Therin Expanse/Vel Rau'dan/index|Vel Rau'dan]].
-
 ## Motivations
-
 - Selling properties

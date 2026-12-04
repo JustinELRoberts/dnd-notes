@@ -10,5 +10,4 @@ tags:
 ---
 
 ## Description
-
 The Kingdom of Moonlight where [[Queen Selun’ra]] guards her people with pride and fear, her city woven into marble and mist.

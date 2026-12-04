@@ -13,10 +13,7 @@ tags:
 ---
 
 ## Description
-
 Ruler of [[Caer Thalor]].
 His emissaries claimed [[Raelor]]'s father's farm when [[Raelor]] was a teen, offering almost nothing in compensation. [[Theratina]] saw him in one of her dreams and asked [[Raelor]] who he was in [[05-Shopping Spree#At The Iron Wake Mug]].
-
 ## Motivations
-
 - TBD

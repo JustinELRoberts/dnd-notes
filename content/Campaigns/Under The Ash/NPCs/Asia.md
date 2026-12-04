@@ -13,9 +13,6 @@ tags:
 ---
 
 ## Description
-
 A [[human]] woman with red hair is very smirky, and has an accent. She works at [[An Unnamed Tavern North of The Unnamed City]].
-
 ## Motivations
-
-- She forgave our bill because we cleaned the place for her
+-  She forgave our bill because we cleaned the place for her

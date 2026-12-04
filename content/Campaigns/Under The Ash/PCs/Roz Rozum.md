@@ -11,14 +11,10 @@ Class: "[[cleric-xphb|Cleric]]"
 Subclass: "[[cleric-xphb-twilight-domain-tce|Twilight Domain]]"
 ---
 
-![[Campaigns/Under The Ash/PCs/_img/Roz Rozum.png| center | 700]]
-
+![[/Campaigns/Under The Ash/PCs/_img/Roz Rozum.png | center | 700]]
 ## Description
-
 Worship the goddess [[faerunian-selune-scag|The Moonmaiden]]. He grew up in an orphanage where he was physically and mentally abused, then escaped and lived on the street. Came across some adventurers who helped him get into a temple, began worshipping [[faerunian-selune-scag|The Moonmaiden]], and now is going out to spread the word.
-
 ## Since
-
 - [[Ferrar]] cursed him into a [[weretiger]] in [[05-Shopping Spree#A conversation with Ferrar]]
 - He died at the [[Arena of Vel'Therin Expanse]] and came back
 - He took [[dawn-war-asmodeus-dmg|Asmodeus]]'s deal to find [[Thompson]]; see [[Deliver Asmodeus's Message]]

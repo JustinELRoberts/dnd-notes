@@ -14,9 +14,6 @@ tags:
 ---
 
 ## Description
-
 A [[dragonborn-xphb|Dragonborn]] man which we briefly spoke to in [[Campaigns/Under The Ash/Locations/Evermore/The Vel’Therin Expanse/Vel Rau'dan/index]] on our way to the [[Arena of Vel'Therin Expanse]].
-
 ## Motivations
-
-- TBD
+-  TBD
